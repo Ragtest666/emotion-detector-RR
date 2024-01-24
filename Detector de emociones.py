@@ -1,3 +1,5 @@
+import pip
+import os
 while True:
     try:
         from deepface import DeepFace
@@ -414,7 +416,7 @@ while True:
         antiguo_trabajo_entry = tk.Entry(frame)
         antiguo_trabajo_entry.grid(row=4, column=1)
 
-        # Botones
+        # Botones 
         entrevistar_button = tk.Button(frame, text="Entrevistar", command=deteccion)
         entrevistar_button.grid(row=5, column=0, padx=10, pady=10)
 
@@ -425,9 +427,7 @@ while True:
         ventana.mainloop()
         break
     except ImportError:
-        exec("pip install opencv-python==4.6.0.66")
+        print("Módulo no instalado")
+        exec=("pip install -r requirements.txt")
         print(exec)
-        exec("pip install mediapipe==0.8.10.1")
-        print(exec)
-        exec("pip install deepface==0.0.75")
-        print(exec)
+        os.system(exec)
