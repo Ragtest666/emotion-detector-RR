@@ -2,7 +2,7 @@
 
 **CENTRO UNIVERSITARIO DE LA COSTA**
 
-![](Aspose.Words.261c497b-999d-4506-b4b1-1f887c777726.001.png)
+![](imgs/Aspose.Words.261c497b-999d-4506-b4b1-1f887c777726.001.png)
 
 **PROTOTIPO DE SELECCIÓN DE CANDIDATOS BASADO EN EL ANÁLISIS DE EMOCIONES CON INTELIGENCIA ARTIFICIAL PARA LA FUERZA DE VENTA EN LA EMPRESA REBECCA REALTORS**
 
@@ -142,7 +142,7 @@ El objetivo general de este proyecto es desarrollar un PROTOTIPO DE SELECCIÓN D
 1. Validar el prototipo mediante pruebas piloto con candidatos reales y obtener retroalimentación para realizar mejoras. Las pruebas piloto son esenciales para medir la efectividad del prototipo en un entorno real y este objetivo destaca la importancia de la retroalimentación continua.
 1. Evaluar el impacto del prototipo en la calidad de las contrataciones y en la eficiencia del proceso de selección de candidatos en Rebecca Realtors. Este objetivo demuestra la relevancia del proyecto al medir su impacto en términos de calidad y eficiencia en el proceso de selección.
 
-# ![](Aspose.Words.261c497b-999d-4506-b4b1-1f887c777726.002.png)<a name="_toc150862575"></a>**Diagrama de Gantt**
+# ![](imgs/Aspose.Words.261c497b-999d-4506-b4b1-1f887c777726.002.png)<a name="_toc150862575"></a>**Diagrama de Gantt**
 
 
 
@@ -241,9 +241,9 @@ Mi plan es llevar a cabo todas las etapas de desarrollo del prototipo por mi cue
 
 La solución propuesta consiste en un sistema de selección de candidatos basado en el análisis de emociones mediante inteligencia artificial. El prototipo se desarrolla con el objetivo de mejorar y optimizar el proceso de reclutamiento en la empresa Rebecca Realtors.
 
-![](Aspose.Words.261c497b-999d-4506-b4b1-1f887c777726.003.png)![](Aspose.Words.261c497b-999d-4506-b4b1-1f887c777726.004.png) ![](Aspose.Words.261c497b-999d-4506-b4b1-1f887c777726.005.png) ![](Aspose.Words.261c497b-999d-4506-b4b1-1f887c777726.006.png)
+![](imgs/Aspose.Words.261c497b-999d-4506-b4b1-1f887c777726.003.png)![](imgs/Aspose.Words.261c497b-999d-4506-b4b1-1f887c777726.004.png) ![](imgs/Aspose.Words.261c497b-999d-4506-b4b1-1f887c777726.005.png) ![](imgs/Aspose.Words.261c497b-999d-4506-b4b1-1f887c777726.006.png)
 
-![](Aspose.Words.261c497b-999d-4506-b4b1-1f887c777726.007.png)
+![](imgs/Aspose.Words.261c497b-999d-4506-b4b1-1f887c777726.007.png)
 
 # <a name="_toc150862591"></a>**Marco teórico**
 
@@ -251,7 +251,7 @@ La implementación del prototipo se basa en un conjunto de tecnologías que perm
 
 
 
-![](Aspose.Words.261c497b-999d-4506-b4b1-1f887c777726.008.png)
+![](imgs/Aspose.Words.261c497b-999d-4506-b4b1-1f887c777726.008.png)
 
 
 
@@ -259,7 +259,7 @@ La implementación del prototipo se basa en un conjunto de tecnologías que perm
 
 
 
-![](Aspose.Words.261c497b-999d-4506-b4b1-1f887c777726.009.png)![](Aspose.Words.261c497b-999d-4506-b4b1-1f887c777726.010.png)![](Aspose.Words.261c497b-999d-4506-b4b1-1f887c777726.011.png)
+![](imgs/Aspose.Words.261c497b-999d-4506-b4b1-1f887c777726.009.png)![](imgs/Aspose.Words.261c497b-999d-4506-b4b1-1f887c777726.010.png)![](imgs/Aspose.Words.261c497b-999d-4506-b4b1-1f887c777726.011.png)
 
 
 
