@@ -142,7 +142,8 @@ El objetivo general de este proyecto es desarrollar un PROTOTIPO DE SELECCIÓN D
 1. Validar el prototipo mediante pruebas piloto con candidatos reales y obtener retroalimentación para realizar mejoras. Las pruebas piloto son esenciales para medir la efectividad del prototipo en un entorno real y este objetivo destaca la importancia de la retroalimentación continua.
 1. Evaluar el impacto del prototipo en la calidad de las contrataciones y en la eficiencia del proceso de selección de candidatos en Rebecca Realtors. Este objetivo demuestra la relevancia del proyecto al medir su impacto en términos de calidad y eficiencia en el proceso de selección.
 
-# ![](imgs/Aspose.Words.261c497b-999d-4506-b4b1-1f887c777726.002.png)<a name="_toc150862575"></a>**Diagrama de Gantt**
+# **Diagrama de Gantt**
+![](imgs/Aspose.Words.261c497b-999d-4506-b4b1-1f887c777726.002.png)<a name="_toc150862575"></a>
 
 
 
