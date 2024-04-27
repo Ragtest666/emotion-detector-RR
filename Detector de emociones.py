@@ -285,9 +285,8 @@ def deteccion():
                             # Leemos los fotogramas
                             ret, frame = cap.read()
                             # Leemos imagen
-                            img = cv2.imread("img.png")
-                            img = cv2.resize(img, dsize=(128, 100))
-                            ani, ali, c = img.shape
+                            
+                            
 
                             # Correccion de color
                             rgb = cv2.cvtColor(frame, cv2.COLOR_BGR2RGB)
@@ -318,13 +317,12 @@ def deteccion():
                                         (255, 255, 0),
                                         1,
                                     )
-                                    frame[10 : ani + 10, 10 : ali + 10] = img
+                                    
 
                                     # Informacion
                                     info = DeepFace.analyze(
                                         rgb,
                                         actions=[
-                                            "age",
                                             "gender",
                                             "race",
                                             "emotion",
@@ -332,9 +330,7 @@ def deteccion():
                                         enforce_detection=False,
                                     )
 
-                                    # Edad
-                                    edad = str(info["age"])
-
+                                    
                                     # Emociones
                                     emociones = info["dominant_emotion"]
 
@@ -346,8 +342,6 @@ def deteccion():
                                     print(
                                         str(gen)
                                         + " de "
-                                        + str(edad)
-                                        + " años de edad, con estado de animo "
                                         + str(emociones)
                                         + " de etnia "
                                         + str(race)
@@ -381,7 +375,7 @@ def deteccion():
                                         if emociones == "surprise":
                                             emociones = "sorprendido"
                                             aumentar_emocionPositiva()
-                                            aumentar_tristeza()
+                                            aumentar_sorpresa()
                                         if emociones == "neutral":
                                             emociones = "neutral"
                                             aumentar_neutro()
